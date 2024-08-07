@@ -1,6 +1,28 @@
-Voici la page d'utilisation d'Animax, incluant la section sur la connexion de votre page Facebook, au format Markdown :
-
 # Utilisation d'Animax
+
+## Step 0: Téléchargement des dépendances et initialisation d'Animax
+
+Avant de pouvoir utiliser Animax, il faut s'assurer que toutes les dépendances nécessaires sont installées et que le projet est initialisé sur Google Colab.
+
+### Exécution du code d'installation
+
+1. **Ouvrez le notebook Animax dans Google Colab :**
+   - Suivez les instructions de la page [Installation](lien_vers_la_page_installation) pour ouvrir le notebook Animax dans Google Colab.
+
+2. **Exécutez la première section:**
+   - La première cellule du notebook install les dépendances:
+   - la deuseme et la  troisiem cellule sert a initialisation  de tools de download et autre de obtention de info et ep de anime depuis son lien.
+
+   - Exécutez cette section en tout au chaque cellule en seul en cliquant sur les bouton "Play" à côté de celle-ci ou en utilisant le raccourci clavier `Shift + Entrée`.
+< image represent un captur de ecran contien la section avec un fleche vers le button run de section>
+
+3. **Vérification de l'installation :**
+   - Le code installera les dépendances nécessaires (gradio, mega.py, youtube-dl) en utilisant `pip`.
+   - Une fois l'installation terminée, un message "✅ Toutes les requirements ont été installées avec succès." s'affichera.
+
+### Prochaines étapes
+
+Une fois l'étape 0 terminée, vous pouvez passer à la section [Connexion de votre page à Animax](lien_vers_la_section_connexion) sur la page Utilisation pour configurer vos informations d'identification Facebook.
 
 ## Connexion de votre page à Animax
 
@@ -8,15 +30,8 @@ Avant d'utiliser les fonctionnalités de téléchargement et de publication, vou
 
 **Cellule de configuration :**
 
-```python
-# @title set your page credit
-# *** REMPLACEZ CES VALEURS PAR VOTRE PAGE ID, JETON D'ACCÈS FACEBOOK ET APP SECRET ***
-PAGE_ID = "338579942662683" # @param {type:"string", placeholder:"id of page"}
-ACCESS_TOKEN = "" # @param {type:"string", placeholder:"access token"}
-# @markdown ---
-# @markdown ### Don't changed if you use `Get Access Token` method
-APP_SECRET = "76326c8e4654d5bb141d0f5c9dd1f51c"  # @param {type:"string", placeholder:"app secret"}
-```
+< capture de ecran mention avec de fleche oú vous devez ajouter PAGE_ID  et ACCESS_TOKEN >
+
 
 **Informations requises :**
 
@@ -131,14 +146,4 @@ Telegram: https://t.me/Animax_By_Alfred
 * La vitesse de téléchargement et de publication peut varier en fonction de votre connexion Internet.
 
 N'hésitez pas à nous contacter si vous avez des questions ou rencontrez des problèmes lors de l'utilisation d'Animax.
-```
-
-**Conseils:**
-
-* Utilisez des captures d'écran pour illustrer les étapes.
-* Mettez en évidence les points importants.
-* Indiquez clairement les prérequis pour chaque fonctionnalité.
-
-J'espère que cela vous aide à créer la page Utilisation de votre wiki GitHub!
-
 
