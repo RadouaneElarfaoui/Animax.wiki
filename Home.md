@@ -24,7 +24,7 @@ Animax a pour but de simplifier le processus de partage d'anime sur Facebook, pe
 
 **Démarrage rapide :**
 
-* **Installation :** Consultez la page [Installation](lien_vers_la_page_dinstallation) pour les instructions d'installation étape par étape.
+* **Installation :** Consultez la page [Installation](installation) pour les instructions d'installation étape par étape.
 * **Utilisation :** Découvrez comment utiliser Animax avec des exemples concrets et des tutoriels sur la page [Utilisation](lien_vers_la_page_dutilisation).
 * **Dépannage:** Trouvez des solutions aux problèmes courants et les réponses aux questions fréquemment posées sur la page [Dépannage](lien_vers_la_page_de_dépannage).
 * **Limitations :** Prenez connaissance des limitations actuelles du projet sur la page [Limitations](lien_vers_la_page_des_limitations).
