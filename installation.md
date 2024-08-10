@@ -11,19 +11,8 @@ Animax est conçu pour être utilisé facilement sur Google Colab. Suivez ces é
    - Sélectionnez la version du projet que vous souhaitez utiliser. La dernière version est généralement recommandée.
 
 3. **Ouverture sur Colab :**
-   - Cliquez sur le bouton "Ouvrir sur Colab" (ou "Open in Colab") présent dans le README du repository. Cela ouvrira le notebook Animax dans un nouvel onglet Google Colab.
-   - Cliquez {
-  "cells": [
-    {
-      "cell_type": "markdown",
-      "metadata": {
-        "id": "view-in-github",
-        "colab_type": "text"
-      },
-      "source": [
-        "<a href=\"https://colab.research.google.com/github/RadouaneElarfaoui/Animax/blob/main/%D9%90Animax_v1_1_0.ipynb\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
-      ]
-    } pour ouvrir Animax v1.1.0
+   - Cliquez sur le bouton [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RadouaneElarfaoui/Animax/blob/main/%D9%90Animax_v1_1_0.ipynb) (ou "Open in Colab") présent dans le fichier de chaque version dans repository. Cela ouvrira le notebook Animax dans un nouvel onglet Google Colab.
+
 
 4. **Exécution des cellules :**
    - Une fois le notebook ouvert dans Colab, exécutez chaque cellule de code dans l'ordre. Vous pouvez exécuter une cellule en cliquant sur le bouton "Play" à côté de celle-ci ou en utilisant le raccourci clavier `Shift + Entrée`.
@@ -55,4 +44,4 @@ Des instructions plus détaillées sur la configuration de votre page Facebook s
 
 ## Prochaines étapes
 
-Une fois l'installation terminée, vous pouvez passer à la page [Utilisation](lien_vers_la_page_utilisation) pour apprendre à utiliser les fonctionnalités d'Animax.
+Une fois l'installation terminée, vous pouvez passer à la page [Utilisation](utilisation) pour apprendre à utiliser les fonctionnalités d'Animax.
