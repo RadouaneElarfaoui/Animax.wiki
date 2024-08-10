@@ -16,8 +16,11 @@ Animax a pour but de simplifier le processus de partage d'anime sur Facebook, pe
 
 **Captures d'écran :**
 
-* **[Insérer une capture d'écran d'Animax - FB Downloader en action, montrant l'interface et les options]**
-* **[Insérer une capture d'écran d'Animax - FB Uploader, avec un exemple de titre et de description utilisant les placeholders]**
+
+![une capture d'écran d'Animax - FB Uploader](https://github.com/user-attachments/assets/aa2f7068-9db2-4d43-90df-6614e0adf6d4)
+
+![une capture d'écran d'Animax - FB Uploader](https://github.com/user-attachments/assets/219de3bd-0ddb-4e2a-8bc1-4d88aa0a867a)
+
 
 **Démarrage rapide :**
 
