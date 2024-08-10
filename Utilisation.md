@@ -78,10 +78,14 @@ Cette option est la plus simple et la plus rapide pour obtenir vos informations 
 
      <img width="850" alt="Capture d'écran 2024-08-10 045942" src="https://github.com/user-attachments/assets/ca56bef7-7a61-4510-b386-70f9538f9e1a">
 
-4. **Saisir les informations d'identification :**
+## Option 2 : Configuration manuelle (avec Facebook for Developers)
+
+_Visitez [Facebook for Developers](https://developers.facebook.com/) pour plus d'informations._
+
+ **Saisir les informations d'identification :**
    - Une fois que vous avez obtenu vos informations d'identification, copiez-les dans la cellule de configuration (voir la section "Connexion de votre page à Animax").
 
-5. **Exécuter la cellule de configuration :**
+ **Exécuter la cellule de configuration :**
    - Exécutez la cellule de configuration pour connecter votre page Facebook à Animax.
 
 ## Animax - FB Downloader : Télécharger des épisodes d'anime
